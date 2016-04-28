@@ -8,8 +8,8 @@ Main topics:
 1. Constexpr, Regex,... (PC)  
 1. Traits, STL Traits,... (PC)
 1. Threads, Random, TBB,... (CB)  
-1. C++ idioms: SFINAE, CRTP, RAII (CB), PIMPL, Object Generator,...
-1. Design patterns for HPC 
+1. C++ idioms: SFINAE, RAII (CB), PIMPL, Object Generator,...
+1. Design patterns for HPC: CRTP,...  
 
 Other:  
   
