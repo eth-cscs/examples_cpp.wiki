@@ -4,7 +4,7 @@ Main topics:
 1. Memory management, *Move semantic*, Smart pointers, *Binding*,... (MB)  
 1. *Lambda* (MB)  
 1. *Template metaprogramming*, Variadic templates,... (MB)  
-1. STL (MB)
+1. STL (PC)
 1. auto, decltype, decltype(auto)
 1. *Constexpr*, Regex,... (PC)  
 1. Traits, STL Traits,... (MB/PC)
